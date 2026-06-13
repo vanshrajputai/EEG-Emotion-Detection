@@ -1,0 +1,12 @@
+# requirements.txt
+# Libraries required to run the EEG emotion classification project.
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+joblib
